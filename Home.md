@@ -2,7 +2,7 @@ Welcome to the physix wiki!
 
 Definition:
 ===========
-Physix is an Experimental, Automated, Build-From-Source, Linux Distribution
+Physix is an Experimental, Automated, Build-From-Source,Punk Rock Linux Distribution
 for i386, and x86_64. It is derived from the Linux From Scratch (LFS+BLFS)
 technical books.
 
